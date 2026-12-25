@@ -119,4 +119,8 @@ class Program
     {
         return firstNumber * secondNumber;
     }
+    static double Division(double firstNumber, double secondNumber)
+    {
+        return firstNumber / secondNumber;
+    }
 }
