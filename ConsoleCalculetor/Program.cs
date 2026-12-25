@@ -71,7 +71,25 @@ class Program
                     break;
 
                 case 3:
-                    Console.WriteLine("Функция ещё не реализована");
+                    Console.Write("Введите первое число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double multFirstNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    Console.Write("Введите второе число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double multSecondNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    double product = Multiplication(multFirstNumber, multSecondNumber);
+
+                    Console.WriteLine($"Результат: { product}");
                     break;
 
                 case 4:
@@ -96,5 +114,9 @@ class Program
     static double Subtraction (double firstNumber, double secondNumber)
     {
         return firstNumber - secondNumber;
+    }
+    static double Multiplication(double firstNumber, double secondNumber)
+    {
+        return firstNumber * secondNumber;
     }
 }
