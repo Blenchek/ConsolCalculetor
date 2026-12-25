@@ -97,4 +97,8 @@ class Program
     {
         return firstNumber - secondNumber;
     }
+    static double Multiplication(double firstNumber, double secondNumber)
+    {
+        return firstNumber * secondNumber;
+    }
 }
