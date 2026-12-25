@@ -27,7 +27,25 @@ class Program
             switch (choice)
             {
                 case 1:
-                    Console.WriteLine("Функция ещё не реализована");
+                    Console.Write("Введите первое число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double firstNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    Console.Write("Введите второе число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double secondNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    double sum = Addition(firstNumber, secondNumber);
+
+                    Console.WriteLine($"Результат: { sum}");
                     break;
 
                 case 2:
@@ -52,5 +70,9 @@ class Program
                     break;
             }
         }
+    }
+    static double Addition(double firstNumber, double secondNumber)
+    {
+        return firstNumber + secondNumber;
     }
 }
