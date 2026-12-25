@@ -49,7 +49,25 @@ class Program
                     break;
 
                 case 2:
-                    Console.WriteLine("Функция ещё не реализована");
+                    Console.Write("Введите первое число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double subfirstNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    Console.Write("Введите второе число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double subsecondNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    double difference = Subtraction(subfirstNumber, subsecondNumber);
+
+                    Console.WriteLine($"Результат: { difference}");
                     break;
 
                 case 3:
@@ -74,5 +92,9 @@ class Program
     static double Addition(double firstNumber, double secondNumber)
     {
         return firstNumber + secondNumber;
+    }
+    static double Subtraction (double firstNumber, double secondNumber)
+    {
+        return firstNumber - secondNumber;
     }
 }
