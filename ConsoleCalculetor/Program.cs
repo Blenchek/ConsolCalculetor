@@ -53,4 +53,8 @@ class Program
             }
         }
     }
+    static double Addition(double firstNumber, double secondNumber)
+    {
+        return firstNumber + secondNumber;
+    }
 }
