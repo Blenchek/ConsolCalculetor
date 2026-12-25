@@ -93,7 +93,31 @@ class Program
                     break;
 
                 case 4:
-                    Console.WriteLine("Функция ещё не реализована");
+                    Console.Write("Введите первое число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double divFirstNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    Console.Write("Введите второе число: ");
+
+                    if (!double.TryParse(Console.ReadLine(), out double divSecondNumber))
+                    {
+                        Console.WriteLine("Ошибка! Введите корректное число.");
+                        break;
+                    }
+
+                    if (divSecondNumber == 0)
+                    {
+                        Console.WriteLine("Ошибка! На ноль делить нельзя.");
+                        break;
+                    }
+
+                    double quotient = Division(divFirstNumber, divSecondNumber);
+
+                    Console.WriteLine($"Результат: { quotient}");
                     break;
 
                 case 0:
